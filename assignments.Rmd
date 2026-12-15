@@ -8,78 +8,28 @@ output:
 
 ## Summary
 
-You will have three individual assignments, six seminar submissions, and one group project: 
+This course includes individual assignments, seminar participation, and a group project: 
 
-* One intro assignment (5%)
 * Seminar participation (30% total; after dropping the lowest score)
-* One paper review (5%) 
-* One analysis assignment (20%)
-* Final group project (40%) which contains multiple parts. 
+* Analysis Assignment (35%)
+* Final group project (35%) which contains multiple parts. 
 
-<font color="red">**Deadlines are all by 11:59 pm (Pacific time) on the due date. Any submission or modification after the due date will not be graded unless you have requested an extension**</font>. If you anticipate having trouble meeting a deadline and need to request an extension/academic concession please reach out via email.
-
-For detailed instructions on how to submit your work, see the [submission guide](submission_guide.html). 
-
-## Timeline Overview
-
-For a visual summary, click [here](timeline.html).
-
-```{r, echo=FALSE, warning=FALSE}
-suppressPackageStartupMessages(library(tidyverse))
-assn <- read.csv("course-admin/assn.csv")
-assn <- assn %>% 
-  select(Category, content, start) %>%
-  filter(Category != "Seminar") %>% 
-  rename(Assignment = content, `Due Date` = start) %>%
-  mutate(`Due Date` = as.Date(`Due Date`, "%Y-%m-%d")) %>%
-  arrange(`Due Date`) %>% 
-  mutate(`Due Date` = format(`Due Date`, "%a %b %d"))
-knitr::kable(assn)
-```
-
-Seminars (you have a week to submit your deliverables after each seminar):
-
-```{r, echo=FALSE, warning=FALSE}
-suppressPackageStartupMessages(library(tidyverse))
-assn <- read.csv("course-admin/assn.csv")
-assn <- assn %>% 
-  select(Category, content, start) %>%
-  filter(Category == "Seminar") %>% 
-  rename(Assignment = content, `Date` = start) %>%
-  mutate(`Date` = as.Date(`Date`, "%Y-%m-%d")) %>%
-  arrange(`Date`) %>% 
-  mutate(`Date` = format(`Date`, "%a %b %d"))
-knitr::kable(assn)
-```
-
-# Assignments Overview
-
-## Intro assignment (5%)
-
-This assignment is designed to give you independent practice in the workflow used for completing and submitting course work: committing and pushing files to GitHub, formatting an R Markdown document, using R to do simple analyses, and writing about your results. Grade point values are listed in the assignment.
-
-The instructions and questions are available [here](https://github.com/STAT540-UBC/intro-assignment/blob/main/intro_assignment.md).
+<font color="red">**Deadlines are all by 11:59 pm (Pacific time) on the due date. Submissions after the deadline will incur a 1% penalty per hour unless you have requested an extension in advance**</font>. If you anticipate having trouble meeting a deadline and need to request an extension/academic concession please reach out via email.
 
 ## Seminar participation (30%)
 
 You will submit short "deliverables" to demonstrate your participation for every seminar. These deliverables give practical experience applying the knowledge that will be helpful on homework, the project, and your future research. Each Seminar session is weighted equally, but the lowest score will be dropped. Seminar deliverables are due on the next Tuesday following the TA-led session for that seminar. See the [Seminars page](seminars.html) for the submission materials and schedule.
 
-## Paper critique (5%)
+## Analysis assignment (35%)
 
-Each student will review and provide a written critique (max 1000 words) of a paper that will be posted on Canvas.
+This assignment assesses your understanding of the seminar and lecture materials. It consists of three parts:
 
-Please see [**critique rubric**](critique.html) for detailed instructions on this task. 
-
-## Analysis assignment (20%)
-
-This assignment will assess your understanding of the seminar and lecture materials. Start early because this assignment will take time to fully work through. Use the issues in the Discussion repo and the seminar time to ask questions. You will find most of the analysis workflow of the assignment in the seminar materials. 
-
-The instruction and questions will be available [here](https://github.com/STAT540-UBC/analysis-assignment/).
-
-The grade point values for each question are listed right in the assignment.
+1. In-class Assessment: written analysis plan
+2. Take-home Assessment: executed analysis and written report
+3. Take-home Assessment: peer review of analysis report
 
 
-## Final group project (40%)
+## Final group project (35%)
 
 ### General principles
 
@@ -120,9 +70,8 @@ Groups will be formed by the instructional team following the results of an in c
 
 Details and grading rubrics for each component of the final group project can be found on the [**Group project rubrics page**](group_project_rubrics.html).
 
-* [Initial Proposal (5%)](group_project_rubrics.html#initial-proposal-5-pts)
-<!-- * [Final Proposal (5%)](group_project_rubrics.html#final-proposal-5-pts) -->
+* [Proposal (5%)](group_project_rubrics.html#initial-proposal-5-pts)
 * [Progress report (5%)](group_project_rubrics.html#progress-report-8-pts)
 * [Final report (10%)](group_project_rubrics.html#final-report-10-pts)
 * [Oral presentation (10%)](group_project_rubrics.html#oral-presentation-15-pts) - A Detailed rubric can be found [here](course-admin/ProjectPresentationRubric.pdf)
-* [Individual report (10%)](group_project_rubrics.html#individual-report-7-pts)
+* [Individual report (5%)](group_project_rubrics.html#individual-report-7-pts)

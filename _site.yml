@@ -24,18 +24,14 @@ navbar:
       menu: 
         - text: ASSIGNMENTS OVERVIEW
           href: assignments.html
-        - text: TIMELINE
-          href: timeline.html
-        - text: SUBMISSION GUIDE
-          href: submission_guide.html
         - text: GROUP PROJECT RUBRICS
           href: group_project_rubrics.html
-        - text: PAPER CRITIQUE RUBRIC
-          href: critique.html
     - text: "PEOPLE"
       menu:
         - text: "Yongjin Park (Instructor)"
           href: about_yongjin.html
+        - text: "Keegan Korthauer (Instructor)"
+          href: about_keegan.html
         - text: "Asfar Lathif (TA)"
           href: about_asfar.html
         - text: "Rachel Schwartz (TA)"

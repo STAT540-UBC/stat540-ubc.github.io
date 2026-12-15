@@ -1,0 +1,197 @@
+---
+title: "Group Project"
+output:
+  distill::distill_article:
+    toc: true
+    toc_depth: 2
+---
+
+## Summary
+
+Identify a biological question of interest and a relevant dataset. Develop and apply a statistical approach that allows you to use the dataset to answer the question.
+
+We assume the biological question and data fall in the general area of high-throughput, large-scale biological investigations *targeted by the course*. Beyond that, it is wide open: methylation, SNPs, miRNAs, CNVs, RNA-Seq, CHiP-Seq, gene networks, ... it's fair game. Avoid a dataset that doesn't have any/much quantitative data, i.e. contains only sequence or discrete data. If you are using published data, it is critical to *be clear about how your project differs from previous literature*.
+
+Note that definitive answers are not necessarily expected. Rather, aim to provide a critical appraisal of the data, the analytical approach, and the results. You will have to handle the competing pressures to "get it right" and "get it done". Shortcomings of the data, misfits between the data or the biological question and the statistical model, etc. are inevitable. Your goal is to identify such issues and discuss them critically, without becoming paralyzed. Demonstrate understanding of the statistical concepts and methods that are the foundation of your analytical approach.
+
+We assume the analytical and computing task will have a substantial statistical component, probably enacted via R. So beware of a major analytical or computational undertaking that is, nonetheless, not statistical (example: constructing a database). Creating useful data visualizations can be absolutely vital and is arguably statistical, but your analysis should go beyond merely creating pretty pictures (but please do include some!). Key concepts, at least some of which should come up in your analysis:
+
+ * the (hypothesized, probably artificial) data-generating model
+
+ * background variation, variance, signal to noise ratio, estimates and their associated standard error
+
+ * relationship between biological factors and experimental factors, apparent relative importance in terms of "explaining" observed data
+
+ * attention to large-scale inference, e.g. control of family-wise error rate or false discovery rate
+ 
+ 
+### Data considerations 
+
+#### Appropriate use of data
+
+If your project involves using unpublished data, ensure your plans are known to the data providers (e.g., your supervisors), and think about implications for publishing - are you are bringing the project team in as collaborators in effect? Are you planning to publish the results of your project, and if so who will be the co-authors? It is best to deal with these questions at the outset of the project.
+
+#### Privacy of project data
+
+The projects are not made public (other than an oral presentation of your work in front of your classmates, which **will be recorded** and made available only to the teaching team and registered students in the course). The project report materials are loaded into GitHub, the secure site we use to manage the course. The course staff and instructors are the only people who have access to the project GitHub repo other than the other members of the project group. The data used can be uploaded to the project, but this can limited or omitted if there are special concerns about privacy etc. - it's primarily the code and write-up about the results that needs to be provided for evaluation.
+
+You can read Github's [security](https://help.github.com/articles/github-security/) and [privacy](https://help.github.com/articles/github-privacy-statement/) policies.
+
+### Group makeup
+
+Groups will be formed by the instructional team, with a target size of 4 members. Groups will be formed with priority for diversity in terms of grad programs/departments. We will try to honour requests for working with specific individuals, and you may come talk to us immediately after receiving group assignments if you'd like to make a change.
+
+### Deliverables & Rubrics
+
+Detailed instructions for each project component and marking rubrics are found below.
+
+## Project contribution multiplier
+
+This rubric is for assessing a student's contribution in the project components. This multiplier may be invoked on any or all of the project components. The multiplier is determined by the student's contribution to the project. The contribution is assessed by the teaching team based on the student's participation in the project, the quality of their work, and their interactions with their team members. This rubric is adapted from the [UBC Master of Data Science grading rubric for projects](https://github.com/UBC-MDS/public/blob/master/rubric/rubric_multiplier.md).
+
+<table style="border-collapse: collapse; width: 100%;">
+  <tr>
+    <th style="border: 2px solid black; padding: 10px;">Solid contribution (1.0)</th>
+    <td style="border: 2px solid black; padding: 10px;">The member whole-heartedly contributed to the project (e.g., meaningful GitHub commits, active communication and participation). Overall, the team member fully met the expectations of their teammates and the teaching team. </td>
+  </tr>
+  <tr>
+    <th style="border: 2px solid black; padding: 10px;">Minor issues (0.9)</th>
+    <td style="border: 2px solid black; padding: 10px;">The member has significant contributions in the project (e.g., meaningful GitHub commits, active participation in labs). The member mostly met the expectations of their team-mates and the teaching team with 1 to 2 exceptions. Some example exceptions include being late on completing tasks, writing with grammatical errors, not communicating with team members. </td>
+  </tr>
+  <tr>
+    <th style="border: 2px solid black; padding: 10px;">Some issues (0.8)</th>
+    <td style="border: 2px solid black; padding: 10px;">The member has reasonable contributions in the project (e.g., meaningful GitHub commits, active participation in labs). The member more or less met the expectations of their teammates and the teaching team with 3 to 5 exceptions. Some example exceptions include erroneous work, doing or redoing other team member's tasks without clear communication, or being late on finishing tasks. </td>
+  </tr>
+  <tr>
+    <th style="border: 2px solid black; padding: 10px;">Multiple issues (0.7)</th>
+    <td style="border: 2px solid black; padding: 10px;">The member has some contributions in the project but only met a few expectations of the team mates and the teaching team. The team mates were not able to rely on them to complete tasks. </td>
+  </tr>
+  <tr>
+    <th style="border: 2px solid black; padding: 10px;">No contribution (0.5)</th>
+    <td style="border: 2px solid black; padding: 10px;">The member has very minimal positive contributions in the project (e.g., only a few commits). They failed to take responsibility and relied on other team mates to complete the project. The member's contribution were more destructive than constructive (e.g., corrupting work done by other team members, doing or redoing other team member's tasks without clear communication, repeatedly violating academic integrity policies). </td>
+  </tr>
+  <tr>
+    <th style="border: 2px solid black; padding: 10px;">Destructive contribution (0.0)</th>
+    <td style="border: 2px solid black; padding: 10px;">The member has no positive contributions in the project. The member's contribution were more destructive than constructive (e.g., corrupting work done by other team members, doing or redoing other team member's tasks without clear communication, repeatedly violating academic integrity policies)</td>
+  </tr>
+</table>
+
+## Project proposal (5%)
+
+Your group will prepare a short written project proposal as a Markdown
+file called `project_proposal.md`, adhering to the word count
+limits below. Add a link to this file in your main group repo
+`README.md` file so the TAs can easily find your work for
+marking. This is a group-level deliverable (one submission per team).
+
+Rubric: Marks will be based on effective communication of the main ideas of the following four aspects:
+
+* Background/Motivation - limit 300 words (1 point)
+  - What is already known in the context of this study?
+
+* Question/Hypothesis - limit 250 words (2 points)
+  - What is the knowledge gap you are trying to fill?
+  - What do you expect to find?
+
+* Data - limit 200 words (1 point)
+  - Describe the content and source of the data you will use?
+  - If using previously published data, how will your project differ from previous literature?
+
+* Analysis Plan - limit 250 words (1 point)
+  - How will you answer your main research question?
+  - How will you distribute the work among your team members?
+
+## Progress report (5%)
+
+Your group progress report will be a Markdown document called `progress_report.md`. Add a link to this file in your main group repo `README.md` file so the TAs can easily find your work for marking.
+
+*What has changed based on the final proposal (1 pt.)
+  - Did your dataset change? If so, why?
+  - Have you decided to do a different analysis than what was mentioned in your proposal? If so, Why?
+  - Are there any changes in task assignments of group members?
+  
+* What is the progress of the analyses (2 pts.)
+  - Since your proposal, you should have decided more concretely on what methods to use for each step of your analyses, and employed some of those methods.
+  - Briefly and concisely explain your methodology and progress for the aims you have investigated so far. Which parts were modified and which parts remained the same?
+  - What R packages or other tools are you using for your analyses? You do not need to provide your scripts in your report.
+  - Provide the links to any markdown reports within your repo to refer to the relevant analysis. 
+  - Provide references.
+
+*Results (2 pts.)
+  - What are your primary results? 
+  - Were you able to answer your hypothesis? Did you have any positive results? If no, postulate a discussion as to why that may be. Provide plots and/or tables to present your results.
+  - List some challenges that you have encountered or anticipate. How will you address them?
+
+## Final report (10%)
+
+This is the final state of your group project repo, including your final written report summarizing your results, all analysis code, and presentation slides. It should contain the materials (or associated live links) an instructor would need to evaluate your work and that a group member would need to reproduce/reuse/extend the work. This is a group-level deliverable.
+
+* Written report (5 pts)
+  - Think of it as a technical report of your presentation that includes analysis and results. This should generally be GitHub Markdown output of your key statistical results generated from R Markdown analyses. Be sure to:
+  - Include text throughout explaining the aim and main conclusions of each part.  
+  - Make sure your code is readable, documented, and could be run by instructors. Make sure you are addressing the important files, such as "inputs" (e.g. links to the dataset(s) you analyzed) and "outputs" (e.g. figures). Provide valid links for the files you use in your scripts. Link to the report in your main README file.
+  - You can find the full detailed rubric for evaluation of the written report [here](course-admin/rubric_final_report.pdf).
+  
+ * GitHub repository organization (5 pts.)
+  - Detailed rubric [here](course-admin/rubric_repro.pdf). Organizing your project files logically and consistently will help your team and the instructors to keep track of them. One best practice is to create subdirectories for different parts of your analyses. For example:
+  - `src`: contains source code (e.g `.R` files)
+  - `results`: contains summary figures and/or reports (e.g. `.pdf` or `html` files)
+  * `presentation`: contains presentation slides files
+  - `reports`: contains the project proposal and progress report deliverables
+  - The `README.md` file in the root directory of your the group repo should contain the summary of your project content/main results, and links to all deliverables. 
+  - Provide a `README.md` file for each subdirectory to summarize its contents and analyses. Your project instructors should be able to go through all of your work just by following your `README.md` file(s). You can include a flow chart if you find it useful. Keep it brief and concise. 
+  - You may include any other directories you find helpful. Example: 
+
+```{r, echo = F, fig.align='center', out.width = "300px", fig.alt = "Example of a group repository directory structure"}
+knitr::include_graphics("images/group_repo.png")
+```  
+  - For lots more detail and discussion on project organization and research computing, see [this article](https://swcarpentry.github.io/good-enough-practices-in-scientific-computing/).
+
+
+## Oral presentation (10%)
+
+Each group will prepare one 20 minute oral presentation, which will be followed by a Q&A period of 5-10 minutes. We will have oral presentation sessions on the last four scheduled lecture sessions. Assignments for presentation dates will be posted on Canvas. Groups may choose to present synchronously (live), or prerecord their presentation and play the video during their presentation slot. This is a group-level deliverable, and all group members should participate, and be present during the presentation even if prerecorded so they can answer questions. In addition, each individual will randomly be assigned 2 other group presentations to peer review (see [Individual report](#individual-report-7-pts)), so be sure to be present during the other presentation days as well.
+
+Resources for pre-recording presentations: If you choose to prerecord your group presentation, you may do so using a variety of tools. One option is to record during a group meeting using [Microsoft Teams](https://support.microsoft.com/en-us/office/record-a-meeting-in-teams-34dfbe7f-b07d-4a27-b4c6-de62f1348c24) or [Zoom](https://support.zoom.us/hc/en-us/articles/201362473-Local-recording). Another option is to record in [Powerpoint](https://support.microsoft.com/en-us/office/record-a-presentation-2570dff5-f81c-40bc-b404-e04e95ffab33). You could also use screencast software such as [QuickTime for Mac](https://support.apple.com/en-ca/guide/quicktime-player/qtp97b08e666/mac). If you need advice (or have advice to share) on recording/editing software for your system, please post in the Discussion repo.
+
+Your oral presentation is evaluated in 4 major categories:
+
+1. Background/introduction (2 points)
+2. Statistical analysis (3 points)
+3. Quality of presentation (2 points)
+4. Scientific maturity (3 points)
+
+You can find the full detailed rubric for presentation evaluation in each of these categories [here](course-admin/ProjectPresentationRubric.pdf).
+
+Your presentation slides files (e.g. `presentation.PPTX` or `presentation.pdf` or `presentation.html`) should be placed in your group repo. If your slides require extra files (e.g. if you used Rmd or Latex), create a subdirectory for those materials. Please provide a link to your final presentation slides in your group repo `README.md`. This is a group-level deliverable and is due with your final report (but is marked as part of your oral presentation).
+
+## Individual report (5%)
+
+A one-page individual report is an individual deliverable submitted on Canvas. The report includes:
+
+* Peer evaluation (2 pts)
+  - You will be randomly assigned to provide peer feedback for oral presentation from other teams.
+  - Following the presentations, please review and provide constructive feedback using the 4-component [Reflect Inquire Suggest Elevate (RISE) model of peer feedback](https://www.risemodel.com/s/RISE-Model-Peer-Feedback.pdf). Include a statement/question for each of the 4 RISE components. 
+  - Please copy and paste each of your peer reviews in the Piazza #peer-review channel (so that the teams can receive your feedback), and include links to these messages in this report.
+
+
+* A concise summary of contributions of each group member (1 pts)
+  - Describes the tasks and contributions of each of your group members
+  - Do you think the task assignments were fairly assigned and appropriate given each member’s background and skills? If no, how would you change it?
+
+
+* Your specific contributions and comments (1 pts)
+  - Explain what are your contributions to the project?
+  - What worked well and what did not? What was the most challenging or rewarding moment during your group project?
+  - How did you find having members of different backgrounds for a scientific project? 
+  - What have you learned from this group project? 
+  - Any other comments on how the group project could have been structured differently (i.e. delivery requirements, assessment) 
+
+* Would you like to share your presentation? (1 pt)
+- Thanks to your feedback, we would like to make project presentation slides available to future students with your consent. Indicate which of the following statements is true (mark in this section is for completion; you will earn 1 point as long as you include one of these statements):
+<ol type="a">
+  <li>I consent to sharing of my team's final presentation slides on the course website for the benefit of future enrolled students as well as potential students.</li>
+  <li>I consent to sharing of my team's final presentation slides via Canvas for the benefit of future enrolled students only.</li>
+  <li>I do not consent to sharing of my team's final presentation slides with anyone.</li>
+</ol>
+- Note that slides will only be shared on the course website if all individuals in your team provide consent level a. Likewise, slides will only be shared on Canvas if all individuals in your team provide consent level a or b. If at least one person in the team selects option c (or does include a statement at all), your slides will not be shared with anyone. Note also that if you have used data that is not publicly available, it is your responsibility to first obtain consent from the data custodian if you choose option a or b.  
