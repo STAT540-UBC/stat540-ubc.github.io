@@ -21,11 +21,9 @@ navbar:
     - text: "SEMINARS"
       href: seminars.html
     - text: "ASSIGNMENTS"
-      menu: 
-        - text: ASSIGNMENTS OVERVIEW
-          href: assignments.html
-        - text: GROUP PROJECT RUBRICS
-          href: group_project_rubrics.html
+      href: assignments.html
+    - text: "GROUP PROJECT"
+      href: group_project.html
     - text: "PEOPLE"
       menu:
         - text: "Yongjin Park (Instructor)"

@@ -68,10 +68,10 @@ Groups will be formed by the instructional team following the results of an in c
 
 ### Deliverables
 
-Details and grading rubrics for each component of the final group project can be found on the [**Group project rubrics page**](group_project_rubrics.html).
+Details and grading rubrics for each component of the final group project can be found on the [**Group project page**](group_project.html).
 
-* [Proposal (5%)](group_project_rubrics.html#initial-proposal-5-pts)
-* [Progress report (5%)](group_project_rubrics.html#progress-report-8-pts)
-* [Final report (10%)](group_project_rubrics.html#final-report-10-pts)
-* [Oral presentation (10%)](group_project_rubrics.html#oral-presentation-15-pts) - A Detailed rubric can be found [here](course-admin/ProjectPresentationRubric.pdf)
-* [Individual report (5%)](group_project_rubrics.html#individual-report-7-pts)
+* Proposal (5%)
+* Progress report (5%)
+* Final report (10%)
+* Oral presentation (10%)
+* Individual report (5%)
