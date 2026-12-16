@@ -2227,7 +2227,12 @@
     color: grey;
   }
 
-  </style>
+  /* keep the logo visible on phones */
+  @media screen and (max-width: 768px) {
+    .distill-site-header a.logo {
+      display: inline-block;
+    }
+  }</style>
   <style type="text/css">
   /* base style */
 
@@ -2403,13 +2408,12 @@
 <header class="header header--fixed" role="banner">
 <nav class="distill-site-nav distill-site-header">
 <div class="nav-left">
-<a class="logo" href="stat540-ubc.github.io/">
+<a class="logo" href="index.html">
 <img src="images/stat540-logo-s.png" alt="Logo"/>
 </a>
 <a href="index.html" class="title"></a>
 </div>
 <div class="nav-right">
-<a href="index.html">HOME</a>
 <a href="syllabus.html">SYLLABUS</a>
 <a href="lectures.html">LECTURES</a>
 <a href="seminars.html">SEMINARS</a>

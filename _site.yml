@@ -10,10 +10,8 @@ exclude: ["*.csv"]
 navbar:
   logo:
     image: images/stat540-logo-s.png
-    href: stat540-ubc.github.io/
+    href: index.html
   right:
-    - text: "HOME"
-      href: index.html
     - text: "SYLLABUS"
       href: syllabus.html
     - text: "LECTURES"

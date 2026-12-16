@@ -118,4 +118,9 @@ a:hover {
   color: grey;
 }
 
-
+/* keep the logo visible on phones */
+@media screen and (max-width: 768px) {
+  .distill-site-header a.logo {
+    display: inline-block;
+  }
+}
