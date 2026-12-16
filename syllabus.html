@@ -2267,7 +2267,8 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   }
 
   .distill-site-header {
-      height: 75px;
+      min-height: 75px;    /* can grow when links wrap */
+      display: flow-root;  /* includes the floated links */
   }
 
 
@@ -2277,8 +2278,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   }
 
   .distill-site-header .nav-right {
-      top: 20%;
-      position: relative;
+      margin-top: 15px;    /* same offset as the old top: 20% */
   }
 
   d-title{
@@ -2296,7 +2296,9 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   /* mouse over link */
   a:hover {
     color: grey;
-  }</style>
+  }
+
+  </style>
   <style type="text/css">
   /* base style */
 
@@ -2491,7 +2493,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <a href="lectures.html">LECTURES</a>
 <a href="seminars.html">SEMINARS</a>
 <a href="assignments.html">ASSIGNMENTS</a>
-<a href="group_project.html">GROUP PROJECT</a>
+<a href="group_project.html">PROJECT</a>
 <div class="nav-dropdown">
 <button class="nav-dropbtn">
 PEOPLE

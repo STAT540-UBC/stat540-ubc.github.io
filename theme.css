@@ -87,7 +87,8 @@ d-appendix {
 }
 
 .distill-site-header {
-    height: 75px;
+    min-height: 75px;    /* can grow when links wrap */
+    display: flow-root;  /* includes the floated links */
 }
 
 
@@ -97,8 +98,7 @@ transform: translateY(-50%);
 }
 
 .distill-site-header .nav-right {
-    top: 20%;
-    position: relative;
+    margin-top: 15px;    /* same offset as the old top: 20% */
 }
 
 d-title{
@@ -117,3 +117,5 @@ d-article a {
 a:hover {
   color: grey;
 }
+
+

@@ -70,7 +70,7 @@ Rubric: Marks will be based on effective communication of the main ideas of the 
 
 Your group progress report will be a Markdown document called `progress_report.md`. Add a link to this file in your main group repo `README.md` file so the TAs can easily find your work for marking.
 
-*What has changed based on the final proposal (1 pt.)
+* What has changed based on the final proposal (1 pt.)
   - Did your dataset change? If so, why?
   - Have you decided to do a different analysis than what was mentioned in your proposal? If so, Why?
   - Are there any changes in task assignments of group members?
@@ -82,7 +82,7 @@ Your group progress report will be a Markdown document called `progress_report.m
   - Provide the links to any markdown reports within your repo to refer to the relevant analysis. 
   - Provide references.
 
-*Results (2 pts.)
+* Results (2 pts.)
   - What are your primary results? 
   - Were you able to answer your hypothesis? Did you have any positive results? If no, postulate a discussion as to why that may be. Provide plots and/or tables to present your results.
   - List some challenges that you have encountered or anticipate. How will you address them?
@@ -92,20 +92,22 @@ Your group progress report will be a Markdown document called `progress_report.m
 This is the final state of your group project repo, including your final written report summarizing your results, all analysis code, and presentation slides. It should contain the materials (or associated live links) an instructor would need to evaluate your work and that a group member would need to reproduce/reuse/extend the work. This is a group-level deliverable.
 
 * Written report (5 pts)
-  - Think of it as a technical report of your presentation that includes analysis and results. This should generally be GitHub Markdown output of your key statistical results generated from R Markdown analyses. Be sure to:
+  - Think of it as a technical report of your presentation that includes analysis and results. This should generally be GitHub Markdown output of your key statistical results generated from R Markdown analyses. 
   - Include text throughout explaining the aim and main conclusions of each part.  
   - Make sure your code is readable, documented, and could be run by instructors. Make sure you are addressing the important files, such as "inputs" (e.g. links to the dataset(s) you analyzed) and "outputs" (e.g. figures). Provide valid links for the files you use in your scripts. Link to the report in your main README file.
   - You can find the full detailed rubric for evaluation of the written report [here](course-admin/rubric_final_report.pdf).
   
- * GitHub repository organization (5 pts.)
-  - Detailed rubric [here](course-admin/rubric_repro.pdf). Organizing your project files logically and consistently will help your team and the instructors to keep track of them. One best practice is to create subdirectories for different parts of your analyses. For example:
-  - `src`: contains source code (e.g `.R` files)
-  - `results`: contains summary figures and/or reports (e.g. `.pdf` or `html` files)
-  * `presentation`: contains presentation slides files
-  - `reports`: contains the project proposal and progress report deliverables
-  - The `README.md` file in the root directory of your the group repo should contain the summary of your project content/main results, and links to all deliverables. 
-  - Provide a `README.md` file for each subdirectory to summarize its contents and analyses. Your project instructors should be able to go through all of your work just by following your `README.md` file(s). You can include a flow chart if you find it useful. Keep it brief and concise. 
-  - You may include any other directories you find helpful. Example: 
+ * GitHub repository organization (5 pts) 
+ 
+   - Detailed rubric [here](course-admin/rubric_repro.pdf). Organizing your project files logically and consistently will help your team and the instructors to keep track of them. One best practice is to create subdirectories for different parts of your analyses. For example:  
+   
+     - `src`: contains source code (e.g `.R` files)
+     - `results`: contains summary figures and/or reports (e.g. `.pdf` or `html` files)
+     - `presentation`: contains presentation slides files
+     - `reports`: contains the project proposal and progress report deliverables
+     - The `README.md` file in the root directory of your the group repo should contain the summary of your project content/main results, and links to all deliverables. 
+     - Provide a `README.md` file for each subdirectory to summarize its contents and analyses. Your project instructors should be able to go through all of your work just by following your `README.md` file(s). You can include a flow chart if you find it useful. Keep it brief and concise. 
+     - You may include any other directories you find helpful. Example: 
 
 ```{r, echo = F, fig.align='center', out.width = "300px", fig.alt = "Example of a group repository directory structure"}
 knitr::include_graphics("images/group_repo.png")
@@ -153,10 +155,10 @@ A one-page individual report is an individual deliverable submitted on Canvas. T
   - Any other comments on how the group project could have been structured differently (i.e. delivery requirements, assessment) 
 
 * Would you like to share your presentation? (1 pt)
-- Thanks to your feedback, we would like to make project presentation slides available to future students with your consent. Indicate which of the following statements is true (mark in this section is for completion; you will earn 1 point as long as you include one of these statements):
+  - Thanks to your feedback, we would like to make project presentation slides available to future students with your consent. Indicate which of the following statements is true (mark in this section is for completion; you will earn 1 point as long as you include one of these statements):
 <ol type="a">
   <li>I consent to sharing of my team's final presentation slides on the course website for the benefit of future enrolled students as well as potential students.</li>
   <li>I consent to sharing of my team's final presentation slides via Canvas for the benefit of future enrolled students only.</li>
   <li>I do not consent to sharing of my team's final presentation slides with anyone.</li>
 </ol>
-- Note that slides will only be shared on the course website if all individuals in your team provide consent level a. Likewise, slides will only be shared on Canvas if all individuals in your team provide consent level a or b. If at least one person in the team selects option c (or does include a statement at all), your slides will not be shared with anyone. Note also that if you have used data that is not publicly available, it is your responsibility to first obtain consent from the data custodian if you choose option a or b.  
+  - Note that slides will only be shared on the course website if all individuals in your team provide consent level a. Likewise, slides will only be shared on Canvas if all individuals in your team provide consent level a or b. If at least one person in the team selects option c (or does include a statement at all), your slides will not be shared with anyone. Note also that if you have used data that is not publicly available, it is your responsibility to first obtain consent from the data custodian if you choose option a or b.  

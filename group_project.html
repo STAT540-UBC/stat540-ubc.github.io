@@ -2264,7 +2264,8 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   }
 
   .distill-site-header {
-      height: 75px;
+      min-height: 75px;    /* can grow when links wrap */
+      display: flow-root;  /* includes the floated links */
   }
 
 
@@ -2274,8 +2275,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   }
 
   .distill-site-header .nav-right {
-      top: 20%;
-      position: relative;
+      margin-top: 15px;    /* same offset as the old top: 20% */
   }
 
   d-title{
@@ -2293,7 +2293,9 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   /* mouse over link */
   a:hover {
     color: grey;
-  }</style>
+  }
+
+  </style>
   <style type="text/css">
   /* base style */
 
@@ -2488,7 +2490,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <a href="lectures.html">LECTURES</a>
 <a href="seminars.html">SEMINARS</a>
 <a href="assignments.html">ASSIGNMENTS</a>
-<a href="group_project.html">GROUP PROJECT</a>
+<a href="group_project.html">PROJECT</a>
 <div class="nav-dropdown">
 <button class="nav-dropbtn">
 PEOPLE
@@ -2621,11 +2623,13 @@ marking. This is a group-level deliverable (one submission per team).</p>
 </ul>
 <h2 id="progress-report-5">Progress report (5%)</h2>
 <p>Your group progress report will be a Markdown document called <code>progress_report.md</code>. Add a link to this file in your main group repo <code>README.md</code> file so the TAs can easily find your work for marking.</p>
-<p>*What has changed based on the final proposal (1 pt.)
-- Did your dataset change? If so, why?
-- Have you decided to do a different analysis than what was mentioned in your proposal? If so, Why?
-- Are there any changes in task assignments of group members?</p>
 <ul>
+<li>What has changed based on the final proposal (1 pt.)
+<ul>
+<li>Did your dataset change? If so, why?</li>
+<li>Have you decided to do a different analysis than what was mentioned in your proposal? If so, Why?</li>
+<li>Are there any changes in task assignments of group members?</li>
+</ul></li>
 <li>What is the progress of the analyses (2 pts.)
 <ul>
 <li>Since your proposal, you should have decided more concretely on what methods to use for each step of your analyses, and employed some of those methods.</li>
@@ -2634,24 +2638,28 @@ marking. This is a group-level deliverable (one submission per team).</p>
 <li>Provide the links to any markdown reports within your repo to refer to the relevant analysis.</li>
 <li>Provide references.</li>
 </ul></li>
+<li>Results (2 pts.)
+<ul>
+<li>What are your primary results?</li>
+<li>Were you able to answer your hypothesis? Did you have any positive results? If no, postulate a discussion as to why that may be. Provide plots and/or tables to present your results.</li>
+<li>List some challenges that you have encountered or anticipate. How will you address them?</li>
+</ul></li>
 </ul>
-<p>*Results (2 pts.)
-- What are your primary results?
-- Were you able to answer your hypothesis? Did you have any positive results? If no, postulate a discussion as to why that may be. Provide plots and/or tables to present your results.
-- List some challenges that you have encountered or anticipate. How will you address them?</p>
 <h2 id="final-report-10">Final report (10%)</h2>
 <p>This is the final state of your group project repo, including your final written report summarizing your results, all analysis code, and presentation slides. It should contain the materials (or associated live links) an instructor would need to evaluate your work and that a group member would need to reproduce/reuse/extend the work. This is a group-level deliverable.</p>
 <ul>
-<li>Written report (5 pts)
+<li><p>Written report (5 pts)</p>
 <ul>
-<li>Think of it as a technical report of your presentation that includes analysis and results. This should generally be GitHub Markdown output of your key statistical results generated from R Markdown analyses. Be sure to:</li>
+<li>Think of it as a technical report of your presentation that includes analysis and results. This should generally be GitHub Markdown output of your key statistical results generated from R Markdown analyses.</li>
 <li>Include text throughout explaining the aim and main conclusions of each part.<br />
 </li>
 <li>Make sure your code is readable, documented, and could be run by instructors. Make sure you are addressing the important files, such as “inputs” (e.g. links to the dataset(s) you analyzed) and “outputs” (e.g. figures). Provide valid links for the files you use in your scripts. Link to the report in your main README file.</li>
 <li>You can find the full detailed rubric for evaluation of the written report <a href="course-admin/rubric_final_report.pdf">here</a>.</li>
 </ul></li>
-<li>GitHub repository organization (5 pts.)</li>
-<li>Detailed rubric <a href="course-admin/rubric_repro.pdf">here</a>. Organizing your project files logically and consistently will help your team and the instructors to keep track of them. One best practice is to create subdirectories for different parts of your analyses. For example:</li>
+<li><p>GitHub repository organization (5 pts)</p>
+<ul>
+<li><p>Detailed rubric <a href="course-admin/rubric_repro.pdf">here</a>. Organizing your project files logically and consistently will help your team and the instructors to keep track of them. One best practice is to create subdirectories for different parts of your analyses. For example:</p>
+<ul>
 <li><code>src</code>: contains source code (e.g <code>.R</code> files)</li>
 <li><code>results</code>: contains summary figures and/or reports (e.g. <code>.pdf</code> or <code>html</code> files)</li>
 <li><code>presentation</code>: contains presentation slides files</li>
@@ -2659,6 +2667,8 @@ marking. This is a group-level deliverable (one submission per team).</p>
 <li>The <code>README.md</code> file in the root directory of your the group repo should contain the summary of your project content/main results, and links to all deliverables.</li>
 <li>Provide a <code>README.md</code> file for each subdirectory to summarize its contents and analyses. Your project instructors should be able to go through all of your work just by following your <code>README.md</code> file(s). You can include a flow chart if you find it useful. Keep it brief and concise.</li>
 <li>You may include any other directories you find helpful. Example:</li>
+</ul></li>
+</ul></li>
 </ul>
 <div class="layout-chunk" data-layout="l-body">
 <p><img src="images/group_repo.png" alt="Example of a group repository directory structure" width="300px" style="display: block; margin: auto;" /></p>
@@ -2700,7 +2710,8 @@ marking. This is a group-level deliverable (one submission per team).</p>
 <li>What have you learned from this group project?</li>
 <li>Any other comments on how the group project could have been structured differently (i.e. delivery requirements, assessment)</li>
 </ul></li>
-<li>Would you like to share your presentation? (1 pt)</li>
+<li>Would you like to share your presentation? (1 pt)
+<ul>
 <li>Thanks to your feedback, we would like to make project presentation slides available to future students with your consent. Indicate which of the following statements is true (mark in this section is for completion; you will earn 1 point as long as you include one of these statements):
 <ol type="a">
 <li>
@@ -2716,7 +2727,8 @@ I do not consent to sharing of my team’s final presentation slides with anyone
 <li>Note that slides will only be shared on the course website if all individuals in your team provide consent level a. Likewise, slides will only be shared on Canvas if all individuals in your team provide consent level a or b. If at least one person in the team selects option c (or does include a statement at all), your slides will not be shared with anyone. Note also that if you have used data that is not publicly available, it is your responsibility to first obtain consent from the data custodian if you choose option a or b.<br />
 </li>
 </ul>
-<div class="sourceCode" id="cb1"><pre class="sourceCode r distill-force-highlighting-css"><code class="sourceCode r"></code></pre></div>
+<div class="sourceCode" id="cb1"><pre class="sourceCode r distill-force-highlighting-css"><code class="sourceCode r"></code></pre></div></li>
+</ul>
 <!--radix_placeholder_article_footer-->
 <!--/radix_placeholder_article_footer-->
 </div>

@@ -22,7 +22,7 @@ navbar:
       href: seminars.html
     - text: "ASSIGNMENTS"
       href: assignments.html
-    - text: "GROUP PROJECT"
+    - text: "PROJECT"
       href: group_project.html
     - text: "PEOPLE"
       menu:
