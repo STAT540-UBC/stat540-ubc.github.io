@@ -12,7 +12,7 @@ output:
  
 ## Teaching Assistant
 
-**Pronouns**: She/Her/Hers
+**Pronouns**: She/Her/Hers  
 **Office hours**: By Appointment
 
 I am a PhD student in the Department of Bioinformatics at UBC, supervised by Dr. Paul Pavlidis.

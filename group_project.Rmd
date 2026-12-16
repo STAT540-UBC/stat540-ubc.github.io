@@ -17,27 +17,27 @@ This rubric is for assessing a student's contribution in the project components.
 <table style="border-collapse: collapse; width: 100%;">
   <tr>
     <th style="border: 2px solid black; padding: 10px;">Solid contribution (1.0)</th>
-    <td style="border: 2px solid black; padding: 10px;">The member whole-heartedly contributed to the project (e.g., meaningful GitHub commits, active communication and participation). Overall, the team member fully met the expectations of their teammates and the teaching team. </td>
+    <td style="border: 2px solid black; padding: 10px;">The member whole-heartedly contributed to the project (e.g., meaningful GitHub commits, active communication and participation). Overall, the team member fully met the expectations of their team and the teaching team. </td>
   </tr>
   <tr>
     <th style="border: 2px solid black; padding: 10px;">Minor issues (0.9)</th>
-    <td style="border: 2px solid black; padding: 10px;">The member has significant contributions in the project (e.g., meaningful GitHub commits, active participation in labs). The member mostly met the expectations of their team-mates and the teaching team with 1 to 2 exceptions. Some example exceptions include being late on completing tasks, writing with grammatical errors, not communicating with team members. </td>
+    <td style="border: 2px solid black; padding: 10px;">The member has significant contributions in the project (e.g., meaningful GitHub commits, active participation in labs). The member mostly met the expectations of their team and the teaching team with 1 to 2 exceptions. Some example exceptions include being late on completing tasks, writing with grammatical errors, not communicating with team members. </td>
   </tr>
   <tr>
     <th style="border: 2px solid black; padding: 10px;">Some issues (0.8)</th>
-    <td style="border: 2px solid black; padding: 10px;">The member has reasonable contributions in the project (e.g., meaningful GitHub commits, active participation in labs). The member more or less met the expectations of their teammates and the teaching team with 3 to 5 exceptions. Some example exceptions include erroneous work, doing or redoing other team member's tasks without clear communication, or being late on finishing tasks. </td>
+    <td style="border: 2px solid black; padding: 10px;">The member has reasonable contributions in the project (e.g., meaningful GitHub commits, active participation in labs). The member more or less met the expectations of their team and the teaching team with 3 to 5 exceptions. Some example exceptions include erroneous work, doing or redoing other team member's tasks without clear communication, or being late on finishing tasks. </td>
   </tr>
   <tr>
     <th style="border: 2px solid black; padding: 10px;">Multiple issues (0.7)</th>
-    <td style="border: 2px solid black; padding: 10px;">The member has some contributions in the project but only met a few expectations of the team mates and the teaching team. The team mates were not able to rely on them to complete tasks. </td>
+    <td style="border: 2px solid black; padding: 10px;">The member has some contributions in the project but only met a few expectations of the team and the teaching team. The team was not able to rely on them to complete tasks. </td>
   </tr>
   <tr>
     <th style="border: 2px solid black; padding: 10px;">No contribution (0.5)</th>
-    <td style="border: 2px solid black; padding: 10px;">The member has very minimal positive contributions in the project (e.g., only a few commits). They failed to take responsibility and relied on other team mates to complete the project. The member's contribution were more destructive than constructive (e.g., corrupting work done by other team members, doing or redoing other team member's tasks without clear communication, repeatedly violating academic integrity policies). </td>
+    <td style="border: 2px solid black; padding: 10px;">The member has very minimal positive contributions in the project (e.g., only a few commits). They failed to take responsibility and relied on other team members to complete the project. The member's contributions were more destructive than constructive (e.g., corrupting work done by other team members, doing or redoing other team member's tasks without clear communication, repeatedly violating academic integrity policies). </td>
   </tr>
   <tr>
     <th style="border: 2px solid black; padding: 10px;">Destructive contribution (0.0)</th>
-    <td style="border: 2px solid black; padding: 10px;">The member has no positive contributions in the project. The member's contribution were more destructive than constructive (e.g., corrupting work done by other team members, doing or redoing other team member's tasks without clear communication, repeatedly violating academic integrity policies)</td>
+    <td style="border: 2px solid black; padding: 10px;">The member has no positive contributions in the project. The member's contributions were more destructive than constructive (e.g., corrupting work done by other team members, doing or redoing other team member's tasks without clear communication, repeatedly violating academic integrity policies)</td>
   </tr>
 </table>
 
@@ -72,7 +72,7 @@ Your group progress report will be a Markdown document called `progress_report.m
 
 * What has changed based on the final proposal (1 pt.)
   - Did your dataset change? If so, why?
-  - Have you decided to do a different analysis than what was mentioned in your proposal? If so, Why?
+  - Have you decided to do a different analysis than what was mentioned in your proposal? If so, why?
   - Are there any changes in task assignments of group members?
   
 * What is the progress of the analyses (2 pts.)
@@ -105,7 +105,7 @@ This is the final state of your group project repo, including your final written
      - `results`: contains summary figures and/or reports (e.g. `.pdf` or `html` files)
      - `presentation`: contains presentation slides files
      - `reports`: contains the project proposal and progress report deliverables
-     - The `README.md` file in the root directory of your the group repo should contain the summary of your project content/main results, and links to all deliverables. 
+     - The `README.md` file in the root directory of your group repo should contain the summary of your project content/main results, and links to all deliverables. 
      - Provide a `README.md` file for each subdirectory to summarize its contents and analyses. Your project instructors should be able to go through all of your work just by following your `README.md` file(s). You can include a flow chart if you find it useful. Keep it brief and concise. 
      - You may include any other directories you find helpful. Example: 
 
@@ -117,7 +117,7 @@ knitr::include_graphics("images/group_repo.png")
 
 ## Oral presentation (10%)
 
-Each group will prepare one 20 minute oral presentation, which will be followed by a Q&A period of 5-10 minutes. We will have oral presentation sessions on the last four scheduled lecture sessions. Assignments for presentation dates will be posted on Canvas. Groups may choose to present synchronously (live), or prerecord their presentation and play the video during their presentation slot. This is a group-level deliverable, and all group members should participate, and be present during the presentation even if prerecorded so they can answer questions. In addition, each individual will randomly be assigned 2 other group presentations to peer review (see [Individual report](#individual-report-7-pts)), so be sure to be present during the other presentation days as well.
+Each group will prepare one 20 minute oral presentation, which will be followed by a Q&A period of 5-10 minutes. We will have oral presentation sessions on the last scheduled lecture sessions. Assignments for presentation dates will be posted on Canvas. Groups may choose to present synchronously (live), or prerecord their presentation and play the video during their presentation slot. This is a group-level deliverable, and all group members should participate, and be present during the presentation even if prerecorded so they can answer questions. In addition, each individual will randomly be assigned 2 other group presentations to peer review (see [Individual report](#individual-report-5)), so be sure to be present during the other presentation days as well.
 
 Resources for pre-recording presentations: If you choose to prerecord your group presentation, you may do so using a variety of tools. One option is to record during a group meeting using [Microsoft Teams](https://support.microsoft.com/en-us/office/record-a-meeting-in-teams-34dfbe7f-b07d-4a27-b4c6-de62f1348c24) or [Zoom](https://support.zoom.us/hc/en-us/articles/201362473-Local-recording). Another option is to record in [Powerpoint](https://support.microsoft.com/en-us/office/record-a-presentation-2570dff5-f81c-40bc-b404-e04e95ffab33). You could also use screencast software such as [QuickTime for Mac](https://support.apple.com/en-ca/guide/quicktime-player/qtp97b08e666/mac). If you need advice (or have advice to share) on recording/editing software for your system, please post in the Discussion repo.
 
@@ -142,12 +142,12 @@ A one-page individual report is an individual deliverable submitted on Canvas. T
   - Please copy and paste each of your peer reviews in the Piazza #peer-review channel (so that the teams can receive your feedback), and include links to these messages in this report.
 
 
-* A concise summary of contributions of each group member (1 pts)
+* A concise summary of contributions of each group member (1 pt)
   - Describes the tasks and contributions of each of your group members
   - Do you think the task assignments were fairly assigned and appropriate given each member’s background and skills? If no, how would you change it?
 
 
-* Your specific contributions and comments (1 pts)
+* Your specific contributions and comments (1 pt)
   - Explain what are your contributions to the project?
   - What worked well and what did not? What was the most challenging or rewarding moment during your group project?
   - How did you find having members of different backgrounds for a scientific project? 
@@ -161,4 +161,4 @@ A one-page individual report is an individual deliverable submitted on Canvas. T
   <li>I consent to sharing of my team's final presentation slides via Canvas for the benefit of future enrolled students only.</li>
   <li>I do not consent to sharing of my team's final presentation slides with anyone.</li>
 </ol>
-  - Note that slides will only be shared on the course website if all individuals in your team provide consent level a. Likewise, slides will only be shared on Canvas if all individuals in your team provide consent level a or b. If at least one person in the team selects option c (or does include a statement at all), your slides will not be shared with anyone. Note also that if you have used data that is not publicly available, it is your responsibility to first obtain consent from the data custodian if you choose option a or b.  
+  - Note that slides will only be shared on the course website if all individuals in your team provide consent level a. Likewise, slides will only be shared on Canvas if all individuals in your team provide consent level a or b. If at least one person in the team selects option c (or does not include a statement at all), your slides will not be shared with anyone. Note also that if you have used data that is not publicly available, it is your responsibility to first obtain consent from the data custodian if you choose option a or b.  

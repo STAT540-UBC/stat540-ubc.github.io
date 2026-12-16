@@ -40,4 +40,4 @@ Yes! See previous question :)
 
 ### I have never used R before. Is STAT 540 for me?
 
-If you have some background in statistics and/or biology, then it could be! But be prepared for a steep learning curve with a lot of self-guided learning, especially if you don't have experience with other programing languages. 
+If you have some background in statistics and/or biology, then it could be! But be prepared for a steep learning curve with a lot of self-guided learning, especially if you don't have experience with other programming languages. 
