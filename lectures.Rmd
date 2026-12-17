@@ -227,9 +227,3 @@ knitr::kable(sched %>%
   kableExtra::column_spec(1, width = "6em") %>%
   kableExtra::kable_styling(full_width = TRUE)
 ```
-
-**Supplemental Files**: 
-
-* Additional companion notes can be found in the [STAT540-UBC/resources GitHub repo](https://github.com/STAT540-UBC/resources)
-* Source files for lectures can be found the [STAT540-UBC/lectures GitHub repo](https://github.com/STAT540-UBC/lectures)
-
