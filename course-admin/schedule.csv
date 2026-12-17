@@ -22,21 +22,21 @@ STAT540,lecture-7,Tue,January,26,4,7,Causality and study design with visualizati
 STAT540,,Thu,January,28,4,,Project proposal,
 STAT540,lecture-8,Tue,February,2,5,8,Genome-wide association studies,Yongjin
 STAT540,lecture-9,Thu,February,4,5,9,Multiple hypothesis testing,Keegan
-STAT540,lecture-10,Tue,February,9,6,10,Roundtable discussion - AI in research,Keegan & Yongjin
+STAT540,,Tue,February,9,6,10,Roundtable discussion: AI in research,Keegan & Yongjin
 STAT540,,Thu,February,11,6,,Analysis Plan (Assessment),
 STAT540,break,Tue,February,16,7,NA,Reading break (no class),
 STAT540,break,Thu,February,18,7,NA,Reading break (no class),
-STAT540,lecture-11,Tue,February,23,8,,Biological networks (cells and proteins),
-STAT540,lecture-12,Thu,February,25,8,11,Clustering and differential analysis,Yongjin
-STAT540,lecture-13,Tue,March,2,9,12,Single-cell genomic technology,Yongjin
-STAT540,lecture-14,Thu,March,4,9,13,Matrix factorization,Yongjin
-STAT540,lecture-15,Tue,March,9,10,14,Regulatory genomics,Keegan
-STAT540,lecture-16,Thu,March,11,10,15,Regression in genomics,Yongjin
-STAT540,lecture-17,Tue,March,16,11,16,Variational autoencoder in single-cell data,Yongjin
-STAT540,lecture-18,Thu,March,18,11,17,Guest lecture,
-STAT540,lecture-19,Tue,March,23,12,18,Guest lecture,
-STAT540,lecture-20,Thu,March,25,13,19,Genomic Data Security,Yongjin
-STAT540,lecture-21,Tue,March,30,14,20,How to Present Your Research,Keegan
+STAT540,lecture-10,Tue,February,23,8,,Biological networks (cells and proteins),
+STAT540,lecture-11,Thu,February,25,8,11,Clustering and differential analysis,Yongjin
+STAT540,lecture-12,Tue,March,2,9,12,Single-cell genomic technology,Yongjin
+STAT540,lecture-13,Thu,March,4,9,13,Matrix factorization,Yongjin
+STAT540,lecture-14,Tue,March,9,10,14,Regulatory genomics,Keegan
+STAT540,lecture-15,Thu,March,11,10,15,Regression in genomics,Yongjin
+STAT540,lecture-16,Tue,March,16,11,16,Variational autoencoder in single-cell data,Yongjin
+STAT540,lecture-17,Thu,March,18,11,17,Guest lecture,
+STAT540,lecture-18,Tue,March,23,12,18,Guest lecture,
+STAT540,lecture-19,Thu,March,25,13,19,Genomic Data Security,Yongjin
+STAT540,lecture-20,Tue,March,30,14,20,How to Present Your Research,Keegan
 STAT540,Presentations,Thu,April,1,15,NA,"Project work time (or Presentations, if needed)",
 STAT540,Presentations,Tue,April,6,16,NA,Final Project Presentations,
 STAT540,Presentations,Thu,April,8,16,NA,Final Project Presentations,
