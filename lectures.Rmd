@@ -63,6 +63,11 @@ if (length(pdf_exists) == 0){
   }
 }
 
+if (length(pdf_exists) == 0 & length(html_exists) == 0){
+  pdf_exists <- rep(FALSE, nrow(cdat))
+  html_exists <- rep(FALSE, nrow(cdat))
+}
+
 ## Insert placeholder link to notes 
 ##cdat$notes[pdf_exists] <-
 ## str_replace(cdat$notes[which(pdf_exists)],
@@ -148,13 +153,13 @@ sched <- dat_cm[["STAT540"]] %>%
 
 
 ## lect 1
-sched$readings[1] <- "[1](https://stat540-ubc.github.io/syllabus.html)"
+#sched$readings[1] <- "[1](https://stat540-ubc.github.io/syllabus.html)"
 
 ## lect 2
-sched$readings[2] <- "[1](https://github.com/STAT540-UBC/lectures/blob/main/lect02-intro-stat-matrix/README.md)"
+#sched$readings[2] <- "[1](https://github.com/STAT540-UBC/lectures/blob/main/lect02-intro-stat-matrix/README.md)"
 
 # lect 3
-sched$readings[3] <- "[1](https://github.com/STAT540-UBC/lectures/blob/main/lect03-defining-problems/README.md)" 
+#sched$readings[3] <- "[1](https://github.com/STAT540-UBC/lectures/blob/main/lect03-defining-problems/README.md)" 
   
 # # lect 4
 # sched$readings[4] <- "
@@ -164,13 +169,13 @@ sched$readings[3] <- "[1](https://github.com/STAT540-UBC/lectures/blob/main/lect
 # "
 # 
 # lect hypothesis
-sched$readings[4] <- "[1](https://github.com/STAT540-UBC/lectures/tree/main/lect04-hypothesis-testing/README.md)"
+#sched$readings[4] <- "[1](https://github.com/STAT540-UBC/lectures/tree/main/lect04-hypothesis-testing/README.md)"
 
 # lect RNA
-sched$readings[5] <- "[1](https://github.com/STAT540-UBC/lectures/tree/main/lect05-rna-seq/README.md)"
+#sched$readings[5] <- "[1](https://github.com/STAT540-UBC/lectures/tree/main/lect05-rna-seq/README.md)"
 
 # lect RNA
-sched$readings[6] <- "[1](https://github.com/STAT540-UBC/lectures/tree/main/lect06-rna-seq-modelling/README.md)"
+#sched$readings[6] <- "[1](https://github.com/STAT540-UBC/lectures/tree/main/lect06-rna-seq-modelling/README.md)"
 
 # # lect 6
 # sched$readings[6] <- "
@@ -183,40 +188,37 @@ sched$readings[6] <- "[1](https://github.com/STAT540-UBC/lectures/tree/main/lect
 # sched$readings[7] <- "[1](http://genomicsclass.github.io/book/pages/interactions_and_contrasts.html)"
 # 
 # lect 8
-sched$readings[9] <- "[1](https://github.com/STAT540-UBC/lectures/blob/main/lect08-single-cell-technology/README.md)"
+#sched$readings[9] <- "[1](https://github.com/STAT540-UBC/lectures/blob/main/lect08-single-cell-technology/README.md)"
 
 # lect 9
-sched$readings[10] <- "[1](https://github.com/STAT540-UBC/lectures/blob/main/lect09-single-cell-factorization/README.md)"
+#sched$readings[10] <- "[1](https://github.com/STAT540-UBC/lectures/blob/main/lect09-single-cell-factorization/README.md)"
 
 # sched$readings[10] <- "[1](https://github.com/STAT540-UBC/lectures/blob/main/lect09-multipleTesting/README.md)"
 # 
 # lect 10
-sched$readings[11] <- "[1](https://github.com/STAT540-UBC/lectures/blob/main/lect10-gwas/README.md)"
+#sched$readings[11] <- "[1](https://github.com/STAT540-UBC/lectures/blob/main/lect10-gwas/README.md)"
  
 # lect 11
-sched$readings[12] <- "[1](https://github.com/STAT540-UBC/lectures/blob/main/lect11-multiple-hypothesis/README.md)"
+#sched$readings[12] <- "[1](https://github.com/STAT540-UBC/lectures/blob/main/lect11-multiple-hypothesis/README.md)"
  
 # lect 12
-sched$readings[15] <- "[1](https://github.com/STAT540-UBC/lectures/blob/main/lect12-regulatory-genomics/README.md)"
+#sched$readings[15] <- "[1](https://github.com/STAT540-UBC/lectures/blob/main/lect12-regulatory-genomics/README.md)"
 
 # lect 14
-sched$readings[17] <- "[1](https://github.com/STAT540-UBC/lectures/blob/main/lect14-biological-networks/README.md)"
+#sched$readings[17] <- "[1](https://github.com/STAT540-UBC/lectures/blob/main/lect14-biological-networks/README.md)"
 
 # lect 15
-sched$readings[18] <- "[1](https://github.com/STAT540-UBC/lectures/blob/main/lect15-clustering-differential-analysis/README.md)"
+#sched$readings[18] <- "[1](https://github.com/STAT540-UBC/lectures/blob/main/lect15-clustering-differential-analysis/README.md)"
 
 # lect 16
-sched$readings[19] <- "[1](https://github.com/STAT540-UBC/lectures/blob/main/lect16-vae-single-cell/README.md)"
+#sched$readings[19] <- "[1](https://github.com/STAT540-UBC/lectures/blob/main/lect16-vae-single-cell/README.md)"
 
 # lect 19
-sched$readings[22] <- "[1](https://github.com/STAT540-UBC/lectures/blob/main/lect19-genomic-data-security/README.md)"
+#sched$readings[22] <- "[1](https://github.com/STAT540-UBC/lectures/blob/main/lect19-genomic-data-security/README.md)"
 
 # lect 20
-sched$readings[23] <- "[1](https://github.com/STAT540-UBC/lectures/blob/main/lect20-how-to-present/README.md)"
+#sched$readings[23] <- "[1](https://github.com/STAT540-UBC/lectures/blob/main/lect20-how-to-present/README.md)"
 
-
-# # in-class project meetings
-# sched$notes[8] <- "[Project proposal meetings](https://canvas.ubc.ca/courses/158233/pages/initial-proposal-feedback-meetings-thurs-jan-30-in-class)"
 
 # print final table
 knitr::kable(sched %>% 

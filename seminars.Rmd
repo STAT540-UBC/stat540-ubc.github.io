@@ -26,7 +26,11 @@ sdat <- rawdat_sm %>%
                         months(ugly_date, abbreviate = TRUE),
                         day))
 sdat %>% head(3)
+```
 
+
+```{r include = FALSE, eval = FALSE}
+## Set to eval = FALSE to remove links to seminar material (while in redevelopment)
 ## link to the page of any seminar where such exists
 smdat <- data.frame(repo = sprintf("https://github.com/STAT540-UBC/seminar-%02d", 
                                    c(1, 2, 2, seq(3,11))))
@@ -55,21 +59,19 @@ sdat <- sdat %>%
   mutate(name = gsub("-", " ", gsub("s", "S", lect))) %>%
   mutate(name = gsub("No Seminar", "", name))
 
-sdat <- sdat %>% 
-  mutate(exists = url.exists(repo)) %>%
-  mutate(repo = ifelse(exists, repo, "")) %>%
-  mutate(link = ifelse(exists,
-                       paste0("[", name, "](", repo, ")"),
-                       name))
+# comment out to remove links to seminar material (while in redevelopment)
+#sdat <- sdat %>% 
+#  mutate(exists = url.exists(repo)) %>%
+#  mutate(repo = ifelse(exists, repo, "")) %>%
+#  mutate(link = ifelse(exists,
+#                       paste0("[", name, "](", repo, ")"),
+#                       name))
 
-sdat <- sdat %>% select(date, link, raw_notes, instructor) %>%
-            dplyr::rename(Date=date, Repo= link,
-                          Topic = raw_notes, 
-                          `Lead TA` = instructor) %>%
-  mutate(Repo = as.character(Repo)) %>%
+sdat <- sdat %>% select(date, raw_notes) %>%
+            dplyr::rename(Date=date,
+                          Topic = raw_notes) %>%
   data.frame()
 
 knitr::kable(sdat, format="html") %>% 
-  kableExtra::column_spec(1:2, width = "6em") %>%
   kableExtra::kable_styling(full_width = TRUE)
 ```
