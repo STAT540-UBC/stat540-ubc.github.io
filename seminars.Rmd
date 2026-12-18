@@ -67,8 +67,9 @@ sdat <- sdat %>%
 #                       paste0("[", name, "](", repo, ")"),
 #                       name))
 
-sdat <- sdat %>% select(date, raw_notes) %>%
+sdat <- sdat %>% select(date, name, raw_notes) %>%
             dplyr::rename(Date=date,
+                          Number = name,
                           Topic = raw_notes) %>%
   data.frame()
 
